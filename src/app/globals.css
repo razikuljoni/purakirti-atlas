@@ -111,3 +111,10 @@ body {
   position: absolute;
   inset: 0;
 }
+
+/* Letter-spacing breaks Bangla conjunct joining and matra continuity.
+   Eyebrow/label tracking applies to Latin only; in Bangla UI mode the
+   tracked labels render with normal spacing so glyphs shape correctly. */
+html[lang="bn"] [class*="tracking-"] {
+  letter-spacing: 0.01em;
+}

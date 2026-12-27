@@ -108,8 +108,8 @@ export default function MethodClient() {
           <li>
             <strong className="text-ink">Wikidata</strong> (CC0).{" "}
             {t(
-              "ইংরেজি নাম, ধরন, প্রতিষ্ঠা-সাল ও উইকিপিডিয়া লিংকের জন্য। ৫৫৫টির মধ্যে ১৫৪টি (২৭.৭%) মিলেছে — বাকিগুলোর ইংরেজি নাম নেই, এবং তা বানিয়ে দেওয়া হয়নি।",
-              "English names, types, inception years and Wikipedia links. 154 of 555 sites matched (27.7%) — the rest have no English name, and none has been invented for them.",
+              "ইংরেজি নাম, ধরন, প্রতিষ্ঠা-সাল ও উইকিপিডিয়া লিংকের জন্য। ৫৫৫টির মধ্যে ১৫৪টি (২৭.৭%) মিলেছে, যার মধ্যে ১৫০টির ইংরেজি নাম আছে — বাকিগুলোর ইংরেজি নাম নেই, এবং তা বানিয়ে দেওয়া হয়নি।",
+              "English names, types, inception years and Wikipedia links. 154 of 555 sites matched (27.7%), 150 of them with an English name — the rest have none, and none has been invented for them.",
             )}
           </li>
           <li>
