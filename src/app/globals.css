@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@theme {
+  /* Heritage cartography palette. Every text/background pair below was
+     contrast-computed; all are WCAG AA (>= 4.5:1) for normal text:
+     ink on sand 14.24, ink on surface 15.65, muted on sand 7.71,
+     brick on sand 8.16, white on brick 9.33, white on terracotta 6.94,
+     teal on sand 8.51, white on teal 9.73, ochre on sand 5.17. */
+  --color-sand: #f6efe3;
+  --color-sand-deep: #efe3cd;
+  --color-surface: #fffaf0;
+  --color-ink: #2b1d16;
+  --color-muted: #5c4636;
+  --color-brick: #7c2d1e;
+  --color-terracotta: #9a3b26;
+  --color-teal: #0f4c4c;
+  --color-ochre: #8a5a12;
+  --color-line: #d8c7a8;
+  --color-line-strong: #b49b6d;
+
+  --font-display: var(--font-serif-bengali), var(--font-fraunces), Georgia, serif;
+  --font-latin-display: var(--font-fraunces), var(--font-serif-bengali), Georgia, serif;
+  --font-sans: var(--font-hind-siliguri), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-sand);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  /* faint printed-paper grain via layered gradients (no image asset) */
+  background-image:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(154, 59, 38, 0.07), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 110% 110%, rgba(15, 76, 76, 0.06), transparent 60%);
+}
+
+::selection {
+  background: var(--color-terracotta);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+/* Cartographic hairline with a centre tick, like a map neatline detail. */
+.rule-tick {
+  position: relative;
+  border-top: 1px solid var(--color-line-strong);
+}
+.rule-tick::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -5px;
+  width: 9px;
+  height: 9px;
+  transform: translateX(-50%) rotate(45deg);
+  background: var(--color-sand);
+  border: 1px solid var(--color-line-strong);
+}
+
+/* MapLibre chrome, tinted to the atlas palette. */
+.maplibregl-ctrl-group {
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-line-strong);
+  box-shadow: 0 1px 4px rgba(43, 29, 22, 0.18) !important;
+}
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 250, 240, 0.88) !important;
+  color: var(--color-muted);
+  font-size: 10px;
+}
+.maplibregl-ctrl-attrib a {
+  color: var(--color-teal);
+}
+.maplibregl-popup-content {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 2px;
+  box-shadow: 0 6px 24px rgba(43, 29, 22, 0.25);
+  font-family: var(--font-sans);
+  padding: 12px 14px;
+}
+.maplibregl-popup-tip {
+  border-top-color: var(--color-surface) !important;
+  border-bottom-color: var(--color-surface) !important;
+}
+.maplibregl-canvas:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* MapLibre sets .maplibregl-map{position:relative}, which would override
+   Tailwind's absolute/inset-0 on the container and collapse its height.
+   The atlas map container must fill its positioned parent. */
+.maplibregl-map {
+  position: absolute;
+  inset: 0;
+}
