@@ -1,0 +1,631 @@
+{
+ "generated": "2026-12-27",
+ "registryTotal": 555,
+ "claimedByDeptDivisionPages": 555,
+ "claimedByMinisterSep2026": 554,
+ "total": 555,
+ "mapped": 477,
+ "mappedPct": 85.9,
+ "withImage": 139,
+ "wikidataMatched": 154,
+ "withImagePct": 25.0,
+ "coordQuality": {
+  "ok": 471,
+  "missing": 66,
+  "invalid-dms-overflow": 9,
+  "wikidata-filled": 6,
+  "incomplete-dms": 2,
+  "unparseable": 1
+ },
+ "coordSource": {
+  "dept-of-archaeology": 471,
+  "None": 78,
+  "wikidata": 6
+ },
+ "matchConfidence": {
+  "None": 401,
+  "high": 126,
+  "medium": 20,
+  "low": 8
+ },
+ "districtsWithSites": 59,
+ "districtsTotal": 64,
+ "byDivision": {
+  "Barishal": {
+   "total": 28,
+   "mapped": 26,
+   "mappedPct": 92.9,
+   "withImage": 9,
+   "wikidataMatched": 10
+  },
+  "Chattogram": {
+   "total": 64,
+   "mapped": 53,
+   "mappedPct": 82.8,
+   "withImage": 26,
+   "wikidataMatched": 28
+  },
+  "Dhaka": {
+   "total": 111,
+   "mapped": 73,
+   "mappedPct": 65.8,
+   "withImage": 32,
+   "wikidataMatched": 35
+  },
+  "Khulna": {
+   "total": 105,
+   "mapped": 103,
+   "mappedPct": 98.1,
+   "withImage": 19,
+   "wikidataMatched": 23
+  },
+  "Mymensingh": {
+   "total": 18,
+   "mapped": 17,
+   "mappedPct": 94.4,
+   "withImage": 6,
+   "wikidataMatched": 6
+  },
+  "Rajshahi": {
+   "total": 153,
+   "mapped": 137,
+   "mappedPct": 89.5,
+   "withImage": 35,
+   "wikidataMatched": 37
+  },
+  "Rangpur": {
+   "total": 59,
+   "mapped": 52,
+   "mappedPct": 88.1,
+   "withImage": 11,
+   "wikidataMatched": 14
+  },
+  "Sylhet": {
+   "total": 17,
+   "mapped": 16,
+   "mappedPct": 94.1,
+   "withImage": 1,
+   "wikidataMatched": 1
+  }
+ },
+ "byDistrict": {
+  "Bagerhat": {
+   "division": "Khulna",
+   "total": 20,
+   "mapped": 19,
+   "mappedPct": 95.0,
+   "withImage": 9,
+   "wikidataMatched": 10
+  },
+  "Bandarban": {
+   "division": "Chattogram",
+   "total": 0,
+   "mapped": 0,
+   "mappedPct": null,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Barguna": {
+   "division": "Barishal",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Barishal": {
+   "division": "Barishal",
+   "total": 10,
+   "mapped": 10,
+   "mappedPct": 100.0,
+   "withImage": 5,
+   "wikidataMatched": 5
+  },
+  "Bhola": {
+   "division": "Barishal",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Bogura": {
+   "division": "Rajshahi",
+   "total": 48,
+   "mapped": 45,
+   "mappedPct": 93.8,
+   "withImage": 6,
+   "wikidataMatched": 6
+  },
+  "Brahmanbaria": {
+   "division": "Chattogram",
+   "total": 6,
+   "mapped": 6,
+   "mappedPct": 100.0,
+   "withImage": 5,
+   "wikidataMatched": 5
+  },
+  "Chandpur": {
+   "division": "Chattogram",
+   "total": 6,
+   "mapped": 6,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Chapainawabganj": {
+   "division": "Rajshahi",
+   "total": 18,
+   "mapped": 12,
+   "mappedPct": 66.7,
+   "withImage": 8,
+   "wikidataMatched": 8
+  },
+  "Chattogram": {
+   "division": "Chattogram",
+   "total": 8,
+   "mapped": 8,
+   "mappedPct": 100.0,
+   "withImage": 4,
+   "wikidataMatched": 5
+  },
+  "Chuadanga": {
+   "division": "Khulna",
+   "total": 2,
+   "mapped": 2,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 1
+  },
+  "Cox's Bazar": {
+   "division": "Chattogram",
+   "total": 0,
+   "mapped": 0,
+   "mappedPct": null,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Cumilla": {
+   "division": "Chattogram",
+   "total": 35,
+   "mapped": 24,
+   "mappedPct": 68.6,
+   "withImage": 9,
+   "wikidataMatched": 10
+  },
+  "Dhaka": {
+   "division": "Dhaka",
+   "total": 35,
+   "mapped": 26,
+   "mappedPct": 74.3,
+   "withImage": 19,
+   "wikidataMatched": 19
+  },
+  "Dinajpur": {
+   "division": "Rangpur",
+   "total": 17,
+   "mapped": 15,
+   "mappedPct": 88.2,
+   "withImage": 6,
+   "wikidataMatched": 7
+  },
+  "Faridpur": {
+   "division": "Dhaka",
+   "total": 2,
+   "mapped": 2,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Feni": {
+   "division": "Chattogram",
+   "total": 6,
+   "mapped": 6,
+   "mappedPct": 100.0,
+   "withImage": 5,
+   "wikidataMatched": 5
+  },
+  "Gaibandha": {
+   "division": "Rangpur",
+   "total": 2,
+   "mapped": 1,
+   "mappedPct": 50.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Gazipur": {
+   "division": "Dhaka",
+   "total": 4,
+   "mapped": 2,
+   "mappedPct": 50.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Gopalganj": {
+   "division": "Dhaka",
+   "total": 6,
+   "mapped": 3,
+   "mappedPct": 50.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Habiganj": {
+   "division": "Sylhet",
+   "total": 2,
+   "mapped": 2,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Jamalpur": {
+   "division": "Mymensingh",
+   "total": 0,
+   "mapped": 0,
+   "mappedPct": null,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Jashore": {
+   "division": "Khulna",
+   "total": 11,
+   "mapped": 11,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Jhalokati": {
+   "division": "Barishal",
+   "total": 3,
+   "mapped": 3,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Jhenaidah": {
+   "division": "Khulna",
+   "total": 21,
+   "mapped": 21,
+   "mappedPct": 100.0,
+   "withImage": 6,
+   "wikidataMatched": 6
+  },
+  "Joypurhat": {
+   "division": "Rajshahi",
+   "total": 4,
+   "mapped": 4,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Khagrachhari": {
+   "division": "Chattogram",
+   "total": 0,
+   "mapped": 0,
+   "mappedPct": null,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Khulna": {
+   "division": "Khulna",
+   "total": 7,
+   "mapped": 7,
+   "mappedPct": 100.0,
+   "withImage": 2,
+   "wikidataMatched": 2
+  },
+  "Kishoreganj": {
+   "division": "Dhaka",
+   "total": 14,
+   "mapped": 12,
+   "mappedPct": 85.7,
+   "withImage": 1,
+   "wikidataMatched": 2
+  },
+  "Kurigram": {
+   "division": "Rangpur",
+   "total": 6,
+   "mapped": 6,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 2
+  },
+  "Kushtia": {
+   "division": "Khulna",
+   "total": 10,
+   "mapped": 9,
+   "mappedPct": 90.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Lakshmipur": {
+   "division": "Chattogram",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Lalmonirhat": {
+   "division": "Rangpur",
+   "total": 2,
+   "mapped": 1,
+   "mappedPct": 50.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Madaripur": {
+   "division": "Dhaka",
+   "total": 3,
+   "mapped": 1,
+   "mappedPct": 33.3,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Magura": {
+   "division": "Khulna",
+   "total": 3,
+   "mapped": 3,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Manikganj": {
+   "division": "Dhaka",
+   "total": 4,
+   "mapped": 3,
+   "mappedPct": 75.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Meherpur": {
+   "division": "Khulna",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Moulvibazar": {
+   "division": "Sylhet",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Munshiganj": {
+   "division": "Dhaka",
+   "total": 9,
+   "mapped": 6,
+   "mappedPct": 66.7,
+   "withImage": 2,
+   "wikidataMatched": 2
+  },
+  "Mymensingh": {
+   "division": "Mymensingh",
+   "total": 12,
+   "mapped": 11,
+   "mappedPct": 91.7,
+   "withImage": 4,
+   "wikidataMatched": 4
+  },
+  "Naogaon": {
+   "division": "Rajshahi",
+   "total": 18,
+   "mapped": 17,
+   "mappedPct": 94.4,
+   "withImage": 7,
+   "wikidataMatched": 7
+  },
+  "Narail": {
+   "division": "Khulna",
+   "total": 16,
+   "mapped": 16,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 1
+  },
+  "Narayanganj": {
+   "division": "Dhaka",
+   "total": 18,
+   "mapped": 13,
+   "mappedPct": 72.2,
+   "withImage": 5,
+   "wikidataMatched": 7
+  },
+  "Narsingdi": {
+   "division": "Dhaka",
+   "total": 6,
+   "mapped": 3,
+   "mappedPct": 50.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Natore": {
+   "division": "Rajshahi",
+   "total": 13,
+   "mapped": 12,
+   "mappedPct": 92.3,
+   "withImage": 2,
+   "wikidataMatched": 2
+  },
+  "Netrokona": {
+   "division": "Mymensingh",
+   "total": 5,
+   "mapped": 5,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Nilphamari": {
+   "division": "Rangpur",
+   "total": 5,
+   "mapped": 5,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 1
+  },
+  "Noakhali": {
+   "division": "Chattogram",
+   "total": 2,
+   "mapped": 2,
+   "mappedPct": 100.0,
+   "withImage": 2,
+   "wikidataMatched": 2
+  },
+  "Pabna": {
+   "division": "Rajshahi",
+   "total": 11,
+   "mapped": 9,
+   "mappedPct": 81.8,
+   "withImage": 2,
+   "wikidataMatched": 4
+  },
+  "Panchagarh": {
+   "division": "Rangpur",
+   "total": 9,
+   "mapped": 9,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Patuakhali": {
+   "division": "Barishal",
+   "total": 7,
+   "mapped": 7,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 2
+  },
+  "Pirojpur": {
+   "division": "Barishal",
+   "total": 6,
+   "mapped": 4,
+   "mappedPct": 66.7,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Rajbari": {
+   "division": "Dhaka",
+   "total": 2,
+   "mapped": 1,
+   "mappedPct": 50.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Rajshahi": {
+   "division": "Rajshahi",
+   "total": 31,
+   "mapped": 29,
+   "mappedPct": 93.5,
+   "withImage": 9,
+   "wikidataMatched": 9
+  },
+  "Rangamati": {
+   "division": "Chattogram",
+   "total": 0,
+   "mapped": 0,
+   "mappedPct": null,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Rangpur": {
+   "division": "Rangpur",
+   "total": 11,
+   "mapped": 9,
+   "mappedPct": 81.8,
+   "withImage": 3,
+   "wikidataMatched": 3
+  },
+  "Satkhira": {
+   "division": "Khulna",
+   "total": 14,
+   "mapped": 14,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 1
+  },
+  "Shariatpur": {
+   "division": "Dhaka",
+   "total": 6,
+   "mapped": 0,
+   "mappedPct": 0.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Sherpur": {
+   "division": "Mymensingh",
+   "total": 1,
+   "mapped": 1,
+   "mappedPct": 100.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Sirajganj": {
+   "division": "Rajshahi",
+   "total": 10,
+   "mapped": 9,
+   "mappedPct": 90.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Sunamganj": {
+   "division": "Sylhet",
+   "total": 2,
+   "mapped": 2,
+   "mappedPct": 100.0,
+   "withImage": 0,
+   "wikidataMatched": 0
+  },
+  "Sylhet": {
+   "division": "Sylhet",
+   "total": 12,
+   "mapped": 11,
+   "mappedPct": 91.7,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Tangail": {
+   "division": "Dhaka",
+   "total": 2,
+   "mapped": 1,
+   "mappedPct": 50.0,
+   "withImage": 1,
+   "wikidataMatched": 1
+  },
+  "Thakurgaon": {
+   "division": "Rangpur",
+   "total": 7,
+   "mapped": 6,
+   "mappedPct": 85.7,
+   "withImage": 1,
+   "wikidataMatched": 1
+  }
+ },
+ "sources": [
+  {
+   "name": "Department of Archaeology, Bangladesh — division pages + per-district PDFs",
+   "url": "https://archaeology.gov.bd/views/sitemap",
+   "accessed": "2026-12-27",
+   "licence": "Government publication; no explicit licence stated on site. Attribute Dept of Archaeology; descriptions reproduced as published — seek permission before commercial reuse."
+  },
+  {
+   "name": "Wikidata (SPARQL)",
+   "url": "https://query.wikidata.org/sparql",
+   "accessed": "2026-12-27",
+   "licence": "CC0"
+  },
+  {
+   "name": "Wikimedia Commons image metadata",
+   "url": "https://commons.wikimedia.org/w/api.php",
+   "accessed": "2026-12-27",
+   "licence": "Per-file; see image.licence per site (mostly CC BY-SA)"
+  },
+  {
+   "name": "Wikipedia: List of archaeological sites in Bangladesh (cross-check only)",
+   "url": "https://en.wikipedia.org/wiki/List_of_archaeological_sites_in_Bangladesh",
+   "accessed": "2026-12-27",
+   "licence": "CC BY-SA 4.0"
+  }
+ ]
+}
