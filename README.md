@@ -126,10 +126,13 @@ pnpm screenshots  # docs/screenshots/* (server must be running on :3200)
 
 ## Deploy notes
 
-- Set **`NEXT_PUBLIC_SITE_URL`** to the real origin before a deploy build —
-  canonical/OG/sitemap/robots derive from it; the fallback is a placeholder
+- Set **`NEXT_PUBLIC_SITE_URL`** (see `.env.example`) to the real origin
+  before a deploy build — canonical/OG/sitemap/robots derive from it. On
+  Vercel, `VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` are used as
+  fallbacks if unset; otherwise the fallback is a placeholder
   (`purakirti-atlas.example.com`) that must never ship.
-- Static hosting (Vercel/Cloudflare Pages) works; images are served
+- Vercel connects directly with defaults (`pnpm install`, `pnpm build`;
+  `prebuild` copies `data/` into `public/data/`). Images are served
   unoptimized from Wikimedia Commons thumbs (already sized), so no
   image-optimizer server is needed. Force HTTPS at the host (HSTS header
   is already set in `next.config.ts`).
