@@ -116,7 +116,7 @@ export default function AtlasClient({
                 value={filters.query}
                 onChange={(e) => set({ query: e.target.value })}
                 placeholder={pick(lang, "যেমন: পানাম, Panam, বগুড়া…", "e.g. Panam, পানাম, Bogura…")}
-                className={`${selectClass} pl-9`}
+                className={`${selectClass} pl-9 py-[9px]`}
               />
             </div>
           </div>
@@ -192,7 +192,7 @@ export default function AtlasClient({
               ))}
             </select>
           </div>
-          <div className="flex items-end gap-3 pb-1">
+          <div className="pt-5">
             <label className="flex cursor-pointer items-center gap-2 text-[15px] whitespace-nowrap">
               <input
                 type="checkbox"
@@ -286,7 +286,7 @@ export default function AtlasClient({
           </p>
           <div
             ref={listRef}
-            className="max-h-[70vh] overflow-y-auto border border-line-strong bg-surface lg:max-h-[calc(100vh-150px)]"
+            className="max-h-[70vh] overflow-y-auto border border-line-strong bg-surface lg:max-h-[calc(100vh-100px)]"
             data-testid="site-list"
           >
             {filtered.length === 0 && (

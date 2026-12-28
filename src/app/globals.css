@@ -46,7 +46,7 @@ body {
 
 :focus-visible {
   outline: 2px solid var(--color-teal);
-  outline-offset: 2px;
+  outline-offset: 0px;
 }
 
 /* Cartographic hairline with a centre tick, like a map neatline detail. */
